@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - ScoreArea
+  - DeathArea
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - h
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 526519637
+    locked: 0
+  - name: Ground
+    uniqueID: 3734666351
+    locked: 0
+  - name: Score
+    uniqueID: 726708515
+    locked: 0
+  - name: Bird
+    uniqueID: 612990009
+    locked: 0
+  - name: Pipe1
+    uniqueID: 433396403
+    locked: 0
+  - name: Pipe2
+    uniqueID: 2376990359
+    locked: 0
+  - name: Menu
+    uniqueID: 1418865601
+    locked: 0
+  m_RenderingLayers:
+  - Default
